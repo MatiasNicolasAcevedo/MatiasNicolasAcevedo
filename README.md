@@ -7,118 +7,81 @@
 > [!IMPORTANT]
 > Te invito a visitar mi página -> <a href="https://matias-acevedo.web.app/" target="_blank" rel="noopener"> https://matias-acevedo.web.app/ </a>
 
-<hr>
-  
-<h3 align="left">✔ Tecnologías / Skills</h3>
+---
 
-<div align="left">
-        Java | Spring Boot | Spring Security | JWT | API REST | MVC |
-        MySQL | PostgreSQL | POO | Java EE | JPA | Hibernate |
-        Flyway | Postman | Swagger | Render | Cloudinary | Testing |
-        JUnit | Mockito | IntelliJ | NetBeans | Eclipse | Agile | Scrum |
-        Kanban | Trello | Jira | Miro | Slack | Docker | Git | GitHub |
-        HTML | CSS | Bootstrap | Tailwind | JavaScript | TypeScript |
-        React | React Router | React Hook Form | Vite | Axios
-</div>
-    
-<br>
-    <h3 align="left">✔ Acerca de Mí:</h3>
-    <dd>
-        &nbsp;&nbsp;&nbsp;
-        🔹 Busco oportunidades para desarrollar soluciones robustas y escalables con java y spring boot.
-    </dd>
-    <br>
-    <dd>
-        &nbsp;&nbsp;&nbsp;
-        🔹 He liderado equipos multidisciplinarios y multiculturales, creando MVPs de alto impacto.
-    </dd>
-    <br>
-    <dd>
-        &nbsp;&nbsp;&nbsp;
-        🔹 Mis fortalezas incluyen habilidades en backend, frontend, liderazgo y resolución de problemas.
-    </dd>
-    <br>
-    <dd>
-        &nbsp;&nbsp;&nbsp;
-        🔹 Mi experiencia previa en roles de atención al cliente, comerciante y emprendedor me ha otorgado una perspectiva única
-        y habilidades interpersonales valiosas que aplico diariamente en mi trabajo, facilitando la comunicación efectiva, la escucha activa y la resolución de conflictos.
-    </dd>
-    <br>
-    <dd>
-        &nbsp;&nbsp;&nbsp;
-        🔹 Soy ordenado, dedicado, apasionado por la tecnología y disfruto el trabajo en equipo para llevar proyectos desde la concepción hasta la implementación exitosa.
-    </dd>
-</dl>
+### ✔ Tecnologías / Skills
 
-<br>
+🔹 **Backend**: Java, Spring Boot, Spring Security, JWT, Hibernate, JPA, API REST, MySQL, PostgreSQL, JUnit, Mockito, MVC, Java EE, POO.
 
-<h3 align="left">✔ Certificaciones Destacadas:</h3>
+🔹 **Frontend**: React, TypeScript, Tailwind, HTML, CSS, JavaScript, Axios, Figma.
 
-<dl>
-    <dd>
-        &nbsp;&nbsp;
-        🔸 <b>No Country</b> - 1st🥇 Hackathon por Justina💗. 
-        <a href="https://drive.google.com/file/d/1Q9sA04c0WOGyL2YTJOI-Abs2H7o7422W/view?usp=drive_link" target="_blank">[ Link Certificado ]</a>
-    </dd>
-   <dd>
-        &nbsp;&nbsp;
-        🔸 <b>Platzi</b> - Desarrollo Backend con Java.
-        <a href="https://drive.google.com/file/d/1JmZml9-Z1girvDX0gOMtL6_qwwPF-hBH/view?usp=sharing" target="_blank">[ Link Certificado ]</a>
-    </dd>
-     <dd>
-        &nbsp;&nbsp;
-        🔸 <b>ATL Academy</b> - Java Backend Developer Bootcamp. 
-        <a href="https://drive.google.com/file/d/1gHpErL6syp5mrwA3pqTsnlu5x14PK7nC/view?usp=drive_link" target="_blank">[ Link Certificado ]</a>
-    </dd>
-    <dd>
-        &nbsp;&nbsp;
-        🔸 <b>Oracle Next Education F2 T5 Back-end</b> - Certificado de Finalización. 
-        <a href="https://app.aluracursos.com/program/certificate/822f7ab7-f6bc-4a8d-9874-35e77bb8fc2c" target="_blank">[ Link Certificado ]</a>
-    </dd>
-    <dd>
-        &nbsp;&nbsp; 
-        🔸 <b>Digit@lers | Telecom | EducaciónIT</b> - Bootcamp Backend Java Developer. 
-        <a href="https://drive.google.com/file/d/1NjM9Mj6VR6zjgYYPfb3Xn0lbZMc843eo/view?usp=drive_link" target="_blank">[ Link Certificado ]</a>
-    </dd>
-    <dd>
-        &nbsp;&nbsp;
-        🔸 <b>Digit@lers | Telecom | EducaciónIT</b> - Bootcamp Frontend React Developer. 
-        <a href="https://drive.google.com/file/d/1NzsJKrIof9RBYm7_RMvBVT5mzpD_KjRh/view?usp=drive_link" target="_blank">[ Link Certificado ]</a>
-    </dd>
-    <dd>
-        &nbsp;&nbsp;
-        🔸 <b>Lista Completa +50 Certificados IT.</b>
-        <a href="https://drive.google.com/drive/folders/1SD7B7iXG0PmdEYuB5nyuoaCHL2uiuOFa?usp=sharing" target="_blank">[ Link al Drive con Certificados ]</a>
-    </dd>
-</dl>
+🔹 **Herramientas**: Docker, Git, Postman, Swagger, IntelliJ, Jira, Trello.
 
-<br>
+🔹 **Metodologías Ágiles**: Agile, Scrum, Kanban.
 
-<h3 align="left">✔ Actualmente:</h3>
+---
 
-<dl>
-    <dd>
-        &nbsp;&nbsp;
-        🔸 Backend Developer | Team Lead | Frontend | Project Manager en <b>No Country</b>.
-        <a href="https://www.nocountry.tech/" target="_blank">[ Link ]</a>
-    </dd>
-    <dd>
-        &nbsp;&nbsp;
-        🔸 Me encuentro en las primeras posiciones del <b>Talent Marketplace</b>.
-        <a href="https://www.nocountry.tech/talent-marketplace" target="_blank">[ Link ]</a>
-    </dd>
-</dl>
+### ✔ Acerca de Mí
 
-<br>
+👨‍💻 **Desarrollador Java | Especialista en Backend | Full Stack Developer con React**
 
-<h3 align="left">✔ Connect with me:</h3>
+🔹 Con **más de 2 años de experiencia profesional**, me especializo en la creación de **soluciones robustas y escalables** usando **Java**, **Spring Boot** y **React**. Mi objetivo es siempre entregar código limpio y eficiente, aplicando buenas prácticas de desarrollo.
 
-<p align="left">
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    🔸 <a href="https://www.linkedin.com/in/matias-nicolas-acevedo/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/matias-nicolas-acevedo/" height="30" width="40" /></a>
-</p>
+🔹 Mi enfoque combina **habilidades técnicas sólidas** con **adaptabilidad** y **proactividad**, trabajando en entornos ágiles y colaborando en equipos multidisciplinarios para asegurar productos de alta calidad.
 
-<br>
+🔹 He trabajado optimizando y manteniendo **sistemas CRM legacy**, asegurando la **mejora continua** de proyectos complejos y asegurando su escalabilidad a largo plazo.
+
+---
+
+### 🏆 **Logros Destacados**
+
+🔹 **1er lugar** en el **Hackathon Justina Lo Cane**: Desarrollo de un MVP innovador desde el backend y frontend con un equipo multidisciplinario.
+
+🔹 **2do lugar** en el **Hackathon Openlab**: Aporté soluciones al frontend usando **React** y **Tailwind CSS**, logrando un resultado impactante.
+
+🔹 **Desarrollo de 7 MVPs funcionales** en equipos multiculturales en **No Country**, desempeñando roles como **Backend**, **Frontend**, **Team Lead** y **Project Manager**.
+
+---
+
+### 🎯 **Lo que Ofrezco**
+
+🔹 **Soluciones escalables y de alto rendimiento** con tecnologías como **Java**, **Spring Boot** y **React**.
+
+🔹 **Adaptabilidad y liderazgo** en la resolución de problemas complejos y en la colaboración eficaz en equipos ágiles.
+
+🔹 **Foco en el cliente**: Experiencia directa en atención al cliente y emprendimiento, lo que me permite comprender y traducir mejor los requerimientos del negocio a soluciones técnicas.
+
+🔹 **Proactividad y trabajo en equipo**: Me apasiona el trabajo colaborativo, aprender de otros y compartir mis conocimientos.
+
+---
+
+### 🚀 **¿Por qué elegir mi perfil?**
+
+Busco seguir creciendo y aportar soluciones que no solo resuelvan los problemas técnicos, sino que también tengan un impacto positivo en los proyectos y empresas con las que trabajo. Si buscas a alguien con experiencia, adaptabilidad y pasión por la tecnología, ¡hablemos!  
+Soy un **desarrollador comprometido**, dispuesto a sumar valor a tus proyectos.
+
+---
+
+💬 **Conectemos**
+
+- LinkedIn: [Matias Acevedo](https://www.linkedin.com/in/matias-nicolas-acevedo/)
+- Web: [matias-acevedo.web.app](https://matias-acevedo.web.app/)
+
+---
+
+### ✔ Certificaciones Destacadas
+
+🔸 **1er lugar - Hackathon Justina Lo Cane** - [Certificado](https://drive.google.com/file/d/1Q9sA04c0WOGyL2YTJOI-Abs2H7o7422W/view?usp=drive_link)  
+🔸 **Platzi** - **Desarrollo Backend con Java** - [Certificado](https://drive.google.com/file/d/1JmZml9-Z1girvDX0gOMtL6_qwwPF-hBH/view?usp=sharing)  
+🔸 **ATL Academy** - **Java Backend Developer Bootcamp** - [Certificado](https://drive.google.com/file/d/1gHpErL6syp5mrwA3pqTsnlu5x14PK7nC/view?usp=drive_link)  
+🔸 **Oracle Next Education F2 T5 Back-end** - [Certificado de Finalización](https://app.aluracursos.com/program/certificate/822f7ab7-f6bc-4a8d-9874-35e77bb8fc2c)  
+🔸 **Digit@lers | Telecom | EducaciónIT** - **Bootcamp Backend Java Developer** - [Certificado](https://drive.google.com/file/d/1NjM9Mj6VR6zjgYYPfb3Xn0lbZMc843eo/view?usp=drive_link)  
+🔸 **Digit@lers | Telecom | EducaciónIT** - **Bootcamp Frontend React Developer** - [Certificado](https://drive.google.com/file/d/1NzsJKrIof9RBYm7_RMvBVT5mzpD_KjRh/view?usp=drive_link)  
+
+🔸 **Lista Completa de +50 Certificados IT** - [Certificados](https://drive.google.com/drive/folders/1SD7B7iXG0PmdEYuB5nyuoaCHL2uiuOFa?usp=sharing)
+
+---
+
 <br>
 
 <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=matiasnicolasacevedo&theme=onedark" alt="matiasnicolasacevedo" /></a> 
