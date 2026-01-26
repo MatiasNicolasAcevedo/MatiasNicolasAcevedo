@@ -11,11 +11,11 @@
 
 ### ✔ Tecnologías / Skills
 
-🔹 **Backend**: Java, Spring Boot, Spring Security, JWT, Hibernate, JPA, API REST, MySQL, PostgreSQL, JUnit, Mockito, MVC, Java EE, POO.
+🔹 **Backend**: Java, Spring Boot, Spring Security, Microservices, JWT, Hibernate, JPA, API REST, MySQL, PostgreSQL, JUnit, Mockito, MVC, Java EE, POO.
 
-🔹 **Frontend**: React, TypeScript, Tailwind, HTML, CSS, JavaScript, Axios, Figma.
+🔹 **Frontend**: React, TypeScript, Tailwind, HTML, CSS, JavaScript, Axios.
 
-🔹 **Herramientas**: Docker, Git, Postman, Swagger, IntelliJ, Jira, Trello.
+🔹 **Herramientas**: AWS, Docker, Git, Postman, Swagger, IntelliJ, Jira, Trello.
 
 🔹 **Metodologías Ágiles**: Agile, Scrum, Kanban.
 
@@ -25,11 +25,11 @@
 
 👨‍💻 **Desarrollador Java | Especialista en Backend | Full Stack Developer con React**
 
-🔹 Con **más de 2 años de experiencia profesional**, me especializo en la creación de **soluciones robustas y escalables** usando **Java**, **Spring Boot** y **React**. Mi objetivo es siempre entregar código limpio y eficiente, aplicando buenas prácticas de desarrollo.
+🔹 Con **más de 3 años de experiencia profesional**, me especializo en la creación de **soluciones robustas y escalables** usando **Java**, **Spring Boot** y **React**. Mi objetivo es siempre entregar código limpio y eficiente, aplicando buenas prácticas de desarrollo.
 
 🔹 Mi enfoque combina **habilidades técnicas sólidas** con **adaptabilidad** y **proactividad**, trabajando en entornos ágiles y colaborando en equipos multidisciplinarios para asegurar productos de alta calidad.
 
-🔹 He trabajado optimizando y manteniendo **sistemas CRM legacy**, asegurando la **mejora continua** de proyectos complejos y asegurando su escalabilidad a largo plazo.
+🔹 He trabajado optimizando y manteniendo **sistemas legacy**, asegurando la **mejora continua** de proyectos complejos y asegurando su escalabilidad a largo plazo.
 
 ---
 
@@ -83,8 +83,7 @@ Soy un **desarrollador comprometido**, dispuesto a sumar valor a tus proyectos.
 ---
 
 <br>
-
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=matiasnicolasacevedo&theme=onedark" alt="matiasnicolasacevedo" /></a> 
+<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-kannan.vercel.app/?username=matiasnicolasacevedo&theme=onedark" alt="matiasnicolasacevedo" /></a> 
 </p>
 
 <br>
