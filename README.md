@@ -1,94 +1,67 @@
-<image align="center" src="https://github.com/user-attachments/assets/c9709c94-c6fc-4f39-9ab0-37e26a942ee3" alt="Banner Readme GitHub">
+# Matias Nicolas Acevedo
 
-<h1 align="center"> ◽ Hola, Soy Matias👋. Java Developer, Full-Stack ◽ </h1>
+**Backend Engineer | Java, Spring Boot, Microservicios | Integración de LLM y agentes de IA**
 
-<br>
+Córdoba, Argentina · [Web](https://matias-acevedo.web.app/) · [LinkedIn](https://www.linkedin.com/in/matias-nicolas-acevedo/)
 
-> [!IMPORTANT]
-> Te invito a visitar mi página -> <a href="https://matias-acevedo.web.app/" target="_blank" rel="noopener"> https://matias-acevedo.web.app/ </a>
+Construyo backends con Java y Spring Boot, los publico e integro modelos de lenguaje cuando resuelven algo concreto. Trabajo con agentes de código a partir de specs, pruebas y revisión.
 
----
+> *Backend engineer focused on Java and Spring Boot. I integrate LLMs into real products and work with coding agents through specs, tests and CI. Most docs are in Spanish.*
 
-### ✔ Tecnologías / Skills
+## Proyectos
 
-🔹 **Backend**: Java, Spring Boot, Spring Security, Microservices, JWT, Hibernate, JPA, API REST, MySQL, PostgreSQL, JUnit, Mockito, MVC, Java EE, POO.
+### [DevNotes](https://github.com/MatiasNicolasAcevedo/devnotes)
 
-🔹 **Frontend**: React, TypeScript, Tailwind, HTML, CSS, JavaScript, Axios.
+<a href="https://youtu.be/vudm1yDf_rY"><img src="https://raw.githubusercontent.com/MatiasNicolasAcevedo/devnotes/main/media/demo/youtube/miniatura-demo.jpg" alt="Ver la demo guiada de DevNotes" width="480"></a>
 
-🔹 **Herramientas**: AWS, Docker, Git, Postman, Swagger, IntelliJ, Jira, Trello.
+Editor de notas privadas para desarrolladores, con historial, transcripción de voz y extracción de texto de capturas.
 
-🔹 **Metodologías Ágiles**: Agile, Scrum, Kanban.
+- Integra Groq, Cloudflare Workers AI y Gemini detrás de una misma interfaz en el backend. El chat con IA está en piloto, con acceso limitado.
+- Login con Google, sesión en el servidor y datos aislados por usuario.
+- Java 21, Spring Boot 4, PostgreSQL, React y TypeScript. Publicado en Render.
 
----
+[Abrir la app](https://devnotes-v2dx.onrender.com/) · [Ver la demo en video](https://youtu.be/vudm1yDf_rY) · [Código](https://github.com/MatiasNicolasAcevedo/devnotes)
 
-### ✔ Acerca de Mí
+### [Starter Spring Boot + React](https://github.com/MatiasNicolasAcevedo/starter-spring-react)
 
-👨‍💻 **Desarrollador Java | Especialista en Backend | Full Stack Developer con React**
+Plantilla para crear y publicar una aplicación completa en un solo contenedor, preparada para trabajar con agentes.
 
-🔹 Con **más de 3 años de experiencia profesional**, me especializo en la creación de **soluciones robustas y escalables** usando **Java**, **Spring Boot** y **React**. Mi objetivo es siempre entregar código limpio y eficiente, aplicando buenas prácticas de desarrollo.
+- Trae `AGENTS.md` y tres skills que funcionan igual en Claude Code y Codex.
+- CI en paralelo, con pruebas contra PostgreSQL real y recorridos en navegador sobre la imagen final.
+- Seguridad resuelta: Google OIDC, CSRF y rutas denegadas por defecto.
 
-🔹 Mi enfoque combina **habilidades técnicas sólidas** con **adaptabilidad** y **proactividad**, trabajando en entornos ágiles y colaborando en equipos multidisciplinarios para asegurar productos de alta calidad.
+### [Justina.io](https://github.com/MatiasNicolasAcevedo/h1-04-java-react)
 
-🔹 He trabajado optimizando y manteniendo **sistemas legacy**, asegurando la **mejora continua** de proyectos complejos y asegurando su escalabilidad a largo plazo.
+Primer puesto en el Hackathon Justina Lo Cane. Trabajé en el backend y el frontend, en un equipo multidisciplinario. [Ver la app](https://hackathon-por-justina.web.app/).
 
----
+## Cómo trabajo con IA
 
-### 🏆 **Logros Destacados**
+1. **Spec primero.** Alcance y criterios de aceptación escritos antes del código.
+2. **Contexto versionado.** Las reglas del repo viven en `AGENTS.md` y los procedimientos repetidos, en skills.
+3. **Pruebas que deciden.** La CI valida cada cambio con bases de datos y navegadores reales.
+4. **Revisión aparte.** Quien implementa un cambio no lo aprueba en el mismo contexto.
 
-🔹 **1er lugar** en el **Hackathon Justina Lo Cane**: Desarrollo de un MVP innovador desde el backend y frontend con un equipo multidisciplinario.
+Se puede ver aplicado en el [AGENTS.md](https://github.com/MatiasNicolasAcevedo/starter-spring-react/blob/main/AGENTS.md) y las [skills](https://github.com/MatiasNicolasAcevedo/starter-spring-react/tree/main/.agents/skills) del starter.
 
-🔹 **2do lugar** en el **Hackathon Openlab**: Aporté soluciones al frontend usando **React** y **Tailwind CSS**, logrando un resultado impactante.
+## Stack
 
-🔹 **Desarrollo de 7 MVPs funcionales** en equipos multiculturales en **No Country**, desempeñando roles como **Backend**, **Frontend**, **Team Lead** y **Project Manager**.
+| | |
+|---|---|
+| **Backend** | Java, Spring Boot, Spring Security, JPA/Hibernate, APIs REST, microservicios |
+| **Datos** | PostgreSQL, MySQL, Flyway |
+| **IA** | Integración de LLM por API, Claude Code, Codex, specs y skills para agentes |
+| **Calidad y entrega** | JUnit, Mockito, Testcontainers, Playwright, Docker, GitHub Actions |
+| **Frontend** | React, TypeScript |
 
----
+## Actividad
 
-### 🎯 **Lo que Ofrezco**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="Contribuciones y pull requests de Matias en GitHub" width="840">
+</picture>
 
-🔹 **Soluciones escalables y de alto rendimiento** con tecnologías como **Java**, **Spring Boot** y **React**.
+## Reconocimientos y formación
 
-🔹 **Adaptabilidad y liderazgo** en la resolución de problemas complejos y en la colaboración eficaz en equipos ágiles.
-
-🔹 **Foco en el cliente**: Experiencia directa en atención al cliente y emprendimiento, lo que me permite comprender y traducir mejor los requerimientos del negocio a soluciones técnicas.
-
-🔹 **Proactividad y trabajo en equipo**: Me apasiona el trabajo colaborativo, aprender de otros y compartir mis conocimientos.
-
----
-
-### 🚀 **¿Por qué elegir mi perfil?**
-
-Busco seguir creciendo y aportar soluciones que no solo resuelvan los problemas técnicos, sino que también tengan un impacto positivo en los proyectos y empresas con las que trabajo. Si buscas a alguien con experiencia, adaptabilidad y pasión por la tecnología, ¡hablemos!  
-Soy un **desarrollador comprometido**, dispuesto a sumar valor a tus proyectos.
-
----
-
-💬 **Conectemos**
-
-- LinkedIn: [Matias Acevedo](https://www.linkedin.com/in/matias-nicolas-acevedo/)
-- Web: [matias-acevedo.web.app](https://matias-acevedo.web.app/)
-
----
-
-### ✔ Certificaciones Destacadas
-
-🔸 **1er lugar - Hackathon Justina Lo Cane** - [Certificado](https://drive.google.com/file/d/1Q9sA04c0WOGyL2YTJOI-Abs2H7o7422W/view?usp=drive_link)  
-🔸 **Platzi** - **Desarrollo Backend con Java** - [Certificado](https://drive.google.com/file/d/1JmZml9-Z1girvDX0gOMtL6_qwwPF-hBH/view?usp=sharing)  
-🔸 **ATL Academy** - **Java Backend Developer Bootcamp** - [Certificado](https://drive.google.com/file/d/1gHpErL6syp5mrwA3pqTsnlu5x14PK7nC/view?usp=drive_link)  
-🔸 **Oracle Next Education F2 T5 Back-end** - [Certificado de Finalización](https://app.aluracursos.com/program/certificate/822f7ab7-f6bc-4a8d-9874-35e77bb8fc2c)  
-🔸 **Digit@lers | Telecom | EducaciónIT** - **Bootcamp Backend Java Developer** - [Certificado](https://drive.google.com/file/d/1NjM9Mj6VR6zjgYYPfb3Xn0lbZMc843eo/view?usp=drive_link)  
-🔸 **Digit@lers | Telecom | EducaciónIT** - **Bootcamp Frontend React Developer** - [Certificado](https://drive.google.com/file/d/1NzsJKrIof9RBYm7_RMvBVT5mzpD_KjRh/view?usp=drive_link)  
-
-🔸 **Lista Completa de +50 Certificados IT** - [Certificados](https://drive.google.com/drive/folders/1SD7B7iXG0PmdEYuB5nyuoaCHL2uiuOFa?usp=sharing)
-
----
-
-<br>
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-kannan.vercel.app/?username=matiasnicolasacevedo&theme=onedark" alt="matiasnicolasacevedo" /></a> 
-</p>
-
-<br>
-
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatiasNicolasAcevedo&layout=compact&theme=cobalt&hide_border=true" width="36%"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=MatiasNicolasAcevedo&show_icons=true&theme=cobalt&hide_border=true" alt="My github stats" width="47%"/> 
-</div>
+- Primer puesto en el [Hackathon Justina Lo Cane](https://drive.google.com/file/d/1Q9sA04c0WOGyL2YTJOI-Abs2H7o7422W/view?usp=drive_link) y segundo en el Hackathon Openlab.
+- Siete MVPs con equipos de No Country, como desarrollador, team lead y project manager.
+- [Más de 50 certificados](https://drive.google.com/drive/folders/1SD7B7iXG0PmdEYuB5nyuoaCHL2uiuOFa?usp=sharing) en backend, frontend y desarrollo de software.

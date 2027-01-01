@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="256" viewBox="0 0 840 256" role="img" aria-label="Actividad en GitHub: 1.464 contribuciones en 12 meses, 433 PRs mergeados en repos públicos, 73 de 90 días activos, últimos tres meses">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.v{font-size:32px;font-weight:600;fill:#1f2328}.l{font-size:15px;fill:#59636e}.m{font-size:14px;fill:#59636e}</style>
+<rect x=".5" y=".5" width="839" height="255" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="28" y="54" class="v">1.464</text><text x="28" y="78" class="l">contribuciones en 12 meses</text>
+<text x="296" y="54" class="v">433</text><text x="296" y="78" class="l">PRs mergeados en repos públicos</text>
+<text x="564" y="54" class="v">73 de 90</text><text x="564" y="78" class="l">días activos, últimos tres meses</text>
+<text x="28" y="124" class="m">Contribuciones por semana, últimos seis meses</text>
+<rect x="28.0" y="214.1" width="24.2" height="3.9" rx="2" fill="#1a7f64"/><text x="28.0" y="238" class="m">jul</text>
+<rect x="58.2" y="202.9" width="24.2" height="15.1" rx="2" fill="#1a7f64"/>
+<rect x="88.3" y="204.0" width="24.2" height="14.0" rx="2" fill="#1a7f64"/>
+<rect x="118.5" y="211.3" width="24.2" height="6.7" rx="2" fill="#1a7f64"/>
+<rect x="148.6" y="212.1" width="24.2" height="5.9" rx="2" fill="#1a7f64"/><text x="148.6" y="238" class="m">ago</text>
+<rect x="178.8" y="214.1" width="24.2" height="3.9" rx="2" fill="#1a7f64"/>
+<rect x="208.9" y="214.9" width="24.2" height="3.1" rx="2" fill="#1a7f64"/>
+<rect x="239.1" y="204.0" width="24.2" height="14.0" rx="2" fill="#1a7f64"/>
+<rect x="269.2" y="213.5" width="24.2" height="4.5" rx="2" fill="#1a7f64"/>
+<rect x="299.4" y="206.8" width="24.2" height="11.2" rx="2" fill="#1a7f64"/><text x="299.4" y="238" class="m">sep</text>
+<rect x="329.5" y="215.0" width="24.2" height="3.0" rx="2" fill="#1a7f64"/>
+<rect x="359.7" y="214.1" width="24.2" height="3.9" rx="2" fill="#1a7f64"/>
+<rect x="389.8" y="208.8" width="24.2" height="9.2" rx="2" fill="#1a7f64"/>
+<rect x="420.0" y="206.6" width="24.2" height="11.4" rx="2" fill="#1a7f64"/><text x="420.0" y="238" class="m">oct</text>
+<rect x="450.2" y="199.3" width="24.2" height="18.7" rx="2" fill="#1a7f64"/>
+<rect x="480.3" y="207.7" width="24.2" height="10.3" rx="2" fill="#1a7f64"/>
+<rect x="510.5" y="183.1" width="24.2" height="34.9" rx="2" fill="#1a7f64"/>
+<rect x="540.6" y="203.5" width="24.2" height="14.5" rx="2" fill="#1a7f64"/><text x="540.6" y="238" class="m">nov</text>
+<rect x="570.8" y="195.4" width="24.2" height="22.6" rx="2" fill="#1a7f64"/>
+<rect x="600.9" y="202.7" width="24.2" height="15.3" rx="2" fill="#1a7f64"/>
+<rect x="631.1" y="184.5" width="24.2" height="33.5" rx="2" fill="#1a7f64"/>
+<rect x="661.2" y="197.6" width="24.2" height="20.4" rx="2" fill="#1a7f64"/>
+<rect x="691.4" y="198.2" width="24.2" height="19.8" rx="2" fill="#1a7f64"/><text x="691.4" y="238" class="m">dic</text>
+<rect x="721.5" y="213.3" width="24.2" height="4.7" rx="2" fill="#1a7f64"/>
+<rect x="751.7" y="146.0" width="24.2" height="72.0" rx="2" fill="#1a7f64"/>
+<rect x="781.8" y="210.2" width="24.2" height="7.8" rx="2" fill="#1a7f64"/>
+</svg>
