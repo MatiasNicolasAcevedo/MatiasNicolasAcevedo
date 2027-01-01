@@ -9,12 +9,12 @@ Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend
 > *Backend engineer with a Java and Spring Boot core, also building frontends with React and TypeScript. I integrate LLMs into products and work with coding agents through planning, specs, harness engineering and CI.*
 
 <p align="center">
-<img src="assets/trophies/hackathon-justina.svg" alt="Primer puesto en el Hackathon Justina Lo Cane" width="108">
-<img src="assets/trophies/pull-requests.svg" alt="Más de 800 pull requests mergeados" width="108">
-<img src="assets/trophies/commits.svg" alt="Más de 1.700 commits" width="108">
-<img src="assets/trophies/hackathon-openlab.svg" alt="Segundo puesto en el Hackathon Openlab" width="108">
-<img src="assets/trophies/mvps.svg" alt="Siete MVPs en equipo en No Country" width="108">
-<img src="assets/trophies/certificados.svg" alt="Más de 50 certificados" width="108">
+<img src="assets/trophies/hackathon-justina.svg" alt="Primer puesto en el Hackathon Justina Lo Cane" width="90">
+<img src="assets/trophies/pull-requests.svg" alt="Más de 800 pull requests mergeados" width="90">
+<img src="assets/trophies/commits.svg" alt="Más de 1.700 commits" width="90">
+<img src="assets/trophies/hackathon-openlab.svg" alt="Segundo puesto en el Hackathon Openlab" width="90">
+<img src="assets/trophies/mvps.svg" alt="Siete MVPs en equipo en No Country" width="90">
+<img src="assets/trophies/certificados.svg" alt="Más de 50 certificados" width="90">
 </p>
 
 ## Stack
