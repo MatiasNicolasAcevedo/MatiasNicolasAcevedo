@@ -1,75 +1,98 @@
-<image align="center" src="https://github.com/user-attachments/assets/c9709c94-c6fc-4f39-9ab0-37e26a942ee3" alt="Banner Readme GitHub">
+<img src="assets/banner.png" alt="Matias Nicolas Acevedo, Backend Engineer. Java, Spring Boot y microservicios, con React y TypeScript. Integración de LLM y agentes de IA. Ilustración de un equipo y un robot que construyen una aplicación." width="100%">
 
-<h1 align="center"> ◽ Hola, Soy Matias👋. Java Developer, Full-Stack ◽ </h1>
+**Backend Engineer | Java, Spring Boot, Microservicios | Integración de LLM y agentes de IA**
 
-<br>
+Córdoba, Argentina · [Web y portfolio](https://matias-acevedo.web.app/) · [LinkedIn](https://www.linkedin.com/in/matias-nicolas-acevedo/)
 
-> [!IMPORTANT]
-> Te invito a visitar mi página -> <a href="https://matias-acevedo.web.app/" target="_blank" rel="noopener"> https://matias-acevedo.web.app/ </a>
+Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend con React y TypeScript. Puedo llevar una funcionalidad completa, desde la base de datos hasta la pantalla, e integrar modelos de lenguaje cuando resuelven algo concreto.
 
----
+> *Backend engineer with a Java and Spring Boot core, also building frontends with React and TypeScript. I integrate LLMs into products and work with coding agents through planning, specs, harness engineering and CI.*
 
-### ✔ Tecnologías / Skills
+<p align="center">
+<img src="assets/trophies/hackathon-justina.svg" alt="Primer puesto en el Hackathon Justina Lo Cane" width="108">
+<img src="assets/trophies/pull-requests.svg" alt="Más de 800 pull requests mergeados" width="108">
+<img src="assets/trophies/commits.svg" alt="Más de 1.700 commits" width="108">
+<img src="assets/trophies/hackathon-openlab.svg" alt="Segundo puesto en el Hackathon Openlab" width="108">
+<img src="assets/trophies/mvps.svg" alt="Siete MVPs en equipo en No Country" width="108">
+<img src="assets/trophies/certificados.svg" alt="Más de 50 certificados" width="108">
+</p>
 
-🔹 **Backend**: Java, Spring Boot, Spring Security, Microservices, JWT, Hibernate, JPA, API REST, MySQL, PostgreSQL, JUnit, Mockito, MVC, Java EE, POO.
+## Stack
 
-🔹 **Frontend**: React, TypeScript, Tailwind, HTML, CSS, JavaScript, Axios.
+**Backend**
 
-🔹 **Herramientas**: AWS, Docker, Git, Postman, Swagger, IntelliJ, Jira, Trello.
+<p>
+<img src="assets/stack/java.svg" alt="Java" height="30">
+<img src="assets/stack/spring-boot.svg" alt="Spring Boot" height="30">
+<img src="assets/stack/spring-security.svg" alt="Spring Security" height="30">
+<img src="assets/stack/hibernate.svg" alt="Hibernate" height="30">
+<img src="assets/stack/microservicios.svg" alt="Microservicios" height="30">
+<img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="30">
+<img src="assets/stack/mysql.svg" alt="MySQL" height="30">
+<img src="assets/stack/flyway.svg" alt="Flyway" height="30">
+</p>
 
-🔹 **Metodologías Ágiles**: Agile, Scrum, Kanban.
+**Frontend**
 
----
+<p>
+<img src="assets/stack/react.svg" alt="React" height="30">
+<img src="assets/stack/typescript.svg" alt="TypeScript" height="30">
+<img src="assets/stack/javascript.svg" alt="JavaScript" height="30">
+<img src="assets/stack/tailwind.svg" alt="Tailwind CSS" height="30">
+<img src="assets/stack/vite.svg" alt="Vite" height="30">
+</p>
 
-### ✔ Acerca de Mí
+**Agentes de código**
 
-👨‍💻 **Desarrollador Java | Especialista en Backend | Full Stack Developer con React**
+<p>
+<img src="assets/stack/claude-code.svg" alt="Claude Code" height="30">
+<img src="assets/stack/codex.svg" alt="Codex" height="30">
+<img src="assets/stack/copilot.svg" alt="GitHub Copilot" height="30">
+<img src="assets/stack/junie.svg" alt="Junie (JetBrains)" height="30">
+</p>
 
-🔹 Con **más de 3 años de experiencia profesional**, me especializo en la creación de **soluciones robustas y escalables** usando **Java**, **Spring Boot** y **React**. Mi objetivo es siempre entregar código limpio y eficiente, aplicando buenas prácticas de desarrollo.
+**IA aplicada**
 
-🔹 Mi enfoque combina **habilidades técnicas sólidas** con **adaptabilidad** y **proactividad**, trabajando en entornos ágiles y colaborando en equipos multidisciplinarios para asegurar productos de alta calidad.
+<p>
+<img src="assets/stack/llm.svg" alt="APIs de LLM" height="30">
+<img src="assets/stack/rag.svg" alt="RAG con pgvector" height="30">
+<img src="assets/stack/tools.svg" alt="Agentes con herramientas" height="30">
+<img src="assets/stack/langchain.svg" alt="LangChain" height="30">
+<img src="assets/stack/python.svg" alt="Python" height="30">
+<img src="assets/stack/fastapi.svg" alt="FastAPI" height="30">
+</p>
 
-🔹 He trabajado optimizando y manteniendo **sistemas legacy**, asegurando la **mejora continua** de proyectos complejos y asegurando su escalabilidad a largo plazo.
+**Calidad y entrega**
 
----
+<p>
+<img src="assets/stack/junit.svg" alt="JUnit" height="30">
+<img src="assets/stack/testcontainers.svg" alt="Testcontainers" height="30">
+<img src="assets/stack/playwright.svg" alt="Playwright" height="30">
+<img src="assets/stack/docker.svg" alt="Docker" height="30">
+<img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="30">
+<img src="assets/stack/git.svg" alt="Git" height="30">
+</p>
 
-### 🏆 **Logros Destacados**
+## Cómo trabajo con IA
 
-🔹 **1er lugar** en el **Hackathon Justina Lo Cane**: Desarrollo de un MVP innovador desde el backend y frontend con un equipo multidisciplinario.
+Uso agentes en todo el ciclo de desarrollo, con un método que adapto a cada proyecto y a cada equipo.
 
-🔹 **2do lugar** en el **Hackathon Openlab**: Aporté soluciones al frontend usando **React** y **Tailwind CSS**, logrando un resultado impactante.
+- **Planificación.** Parto de la idea, comparo alternativas y tomo las decisiones de alcance y arquitectura. El plan queda listo antes de escribir código.
+- **Specs.** Cada entrega define su alcance, sus criterios de aceptación y cómo se va a comprobar.
+- **Harness engineering.** Preparo el entorno del agente: reglas del repo, skills, hooks, permisos y verificaciones automáticas.
+- **Tablero vivo y bitácora.** El estado, las decisiones y el próximo paso quedan versionados. Otra persona u otro agente puede retomar sin perder contexto.
+- **El modelo adecuado para cada tarea.** Uso los más capaces para planificar y revisar, y otros más livianos para tareas acotadas.
+- **Pruebas y revisión.** Pruebas automáticas, CI y una revisión independiente de quien implementó.
 
-🔹 **Desarrollo de 7 MVPs funcionales** en equipos multiculturales en **No Country**, desempeñando roles como **Backend**, **Frontend**, **Team Lead** y **Project Manager**.
+También llevo la IA al producto: búsqueda semántica con respuestas citadas, agentes que consultan datos con herramientas, voz a texto y OCR. Integro varios proveedores de modelos, con respaldo cuando uno falla, y las decisiones importantes quedan en manos de una persona.
 
----
+## Logros destacados
 
-### 🎯 **Lo que Ofrezco**
+- **Primer puesto** en el Hackathon Justina Lo Cane, con un MVP desarrollado en un equipo multidisciplinario.
+- **Segundo puesto** en el Hackathon Openlab.
+- **Siete MVPs funcionales** con equipos de No Country, en roles de backend, frontend, team lead y project manager.
 
-🔹 **Soluciones escalables y de alto rendimiento** con tecnologías como **Java**, **Spring Boot** y **React**.
-
-🔹 **Adaptabilidad y liderazgo** en la resolución de problemas complejos y en la colaboración eficaz en equipos ágiles.
-
-🔹 **Foco en el cliente**: Experiencia directa en atención al cliente y emprendimiento, lo que me permite comprender y traducir mejor los requerimientos del negocio a soluciones técnicas.
-
-🔹 **Proactividad y trabajo en equipo**: Me apasiona el trabajo colaborativo, aprender de otros y compartir mis conocimientos.
-
----
-
-### 🚀 **¿Por qué elegir mi perfil?**
-
-Busco seguir creciendo y aportar soluciones que no solo resuelvan los problemas técnicos, sino que también tengan un impacto positivo en los proyectos y empresas con las que trabajo. Si buscas a alguien con experiencia, adaptabilidad y pasión por la tecnología, ¡hablemos!  
-Soy un **desarrollador comprometido**, dispuesto a sumar valor a tus proyectos.
-
----
-
-💬 **Conectemos**
-
-- LinkedIn: [Matias Acevedo](https://www.linkedin.com/in/matias-nicolas-acevedo/)
-- Web: [matias-acevedo.web.app](https://matias-acevedo.web.app/)
-
----
-
-### ✔ Certificaciones Destacadas
+## Certificaciones Destacadas
 
 🔸 **1er lugar - Hackathon Justina Lo Cane** - [Certificado](https://drive.google.com/file/d/1Q9sA04c0WOGyL2YTJOI-Abs2H7o7422W/view?usp=drive_link)  
 🔸 **Platzi** - **Desarrollo Backend con Java** - [Certificado](https://drive.google.com/file/d/1JmZml9-Z1girvDX0gOMtL6_qwwPF-hBH/view?usp=sharing)  
@@ -80,15 +103,9 @@ Soy un **desarrollador comprometido**, dispuesto a sumar valor a tus proyectos.
 
 🔸 **Lista Completa de +50 Certificados IT** - [Certificados](https://drive.google.com/drive/folders/1SD7B7iXG0PmdEYuB5nyuoaCHL2uiuOFa?usp=sharing)
 
----
+## En números
 
-<br>
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-kannan.vercel.app/?username=matiasnicolasacevedo&theme=onedark" alt="matiasnicolasacevedo" /></a> 
+<p align="center">
+<img src="assets/stats.svg" alt="Más de 2.400 contribuciones, 1.700 commits, 800 pull requests mergeados y 40 repositorios" width="335">
+<img src="assets/languages.svg" alt="Lenguaje principal por repositorio: Java 50 %, TypeScript 18 %, JavaScript 12 %, otros 20 %" width="335">
 </p>
-
-<br>
-
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatiasNicolasAcevedo&layout=compact&theme=cobalt&hide_border=true" width="36%"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=MatiasNicolasAcevedo&show_icons=true&theme=cobalt&hide_border=true" alt="My github stats" width="47%"/> 
-</div>
