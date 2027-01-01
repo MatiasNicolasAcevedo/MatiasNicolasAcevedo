@@ -21,35 +21,43 @@ Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend
 
 **Backend**
 
+<p>
 <img src="assets/stack/java.svg" alt="Java" height="30">
 <img src="assets/stack/spring-boot.svg" alt="Spring Boot" height="30">
 <img src="assets/stack/spring-security.svg" alt="Spring Security" height="30">
 <img src="assets/stack/hibernate.svg" alt="Hibernate" height="30">
 <img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="30">
 <img src="assets/stack/mysql.svg" alt="MySQL" height="30">
+</p>
 
 **Frontend**
 
+<p>
 <img src="assets/stack/react.svg" alt="React" height="30">
 <img src="assets/stack/typescript.svg" alt="TypeScript" height="30">
 <img src="assets/stack/javascript.svg" alt="JavaScript" height="30">
 <img src="assets/stack/tailwind.svg" alt="Tailwind CSS" height="30">
 <img src="assets/stack/vite.svg" alt="Vite" height="30">
+</p>
 
 **IA**
 
+<p>
 <img src="assets/stack/claude-code.svg" alt="Claude Code" height="30">
 <img src="assets/stack/codex.svg" alt="Codex" height="30">
 <img src="assets/stack/gemini.svg" alt="Gemini API" height="30">
+</p>
 
 **Calidad y entrega**
 
+<p>
 <img src="assets/stack/junit.svg" alt="JUnit" height="30">
 <img src="assets/stack/testcontainers.svg" alt="Testcontainers" height="30">
 <img src="assets/stack/playwright.svg" alt="Playwright" height="30">
 <img src="assets/stack/docker.svg" alt="Docker" height="30">
 <img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="30">
 <img src="assets/stack/git.svg" alt="Git" height="30">
+</p>
 
 ## Cómo trabajo con IA
 
