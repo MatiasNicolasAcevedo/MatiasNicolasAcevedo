@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Lenguaje principal por repositorio: Java 50 %, TypeScript 18 %, JavaScript 12 %, Otros 20 %">
+<rect x=".5" y=".5" width="399" height="199" rx="6" fill="#0c1f21" stroke="#2c5552"/>
+<text x="24" y="36" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="18" fill="#40d6be">Lenguajes por repositorio</text>
+<clipPath id="r"><rect x="24" y="56" width="352" height="12" rx="6"/></clipPath><g clip-path="url(#r)"><rect x="24.0" y="56" width="176.0" height="12" fill="#f2994a"/><rect x="200.0" y="56" width="61.6" height="12" fill="#4a9eea"/><rect x="261.6" y="56" width="44.0" height="12" fill="#f2d14e"/><rect x="305.6" y="56" width="70.4" height="12" fill="#8aa6a1"/></g>
+<circle cx="29" cy="93" r="5" fill="#f2994a"/><text x="42" y="98" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#eef6f4">Java <tspan fill="#a9cfc7">50 %</tspan></text>
+<circle cx="213" cy="93" r="5" fill="#4a9eea"/><text x="226" y="98" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#eef6f4">TypeScript <tspan fill="#a9cfc7">18 %</tspan></text>
+<circle cx="29" cy="121" r="5" fill="#f2d14e"/><text x="42" y="126" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#eef6f4">JavaScript <tspan fill="#a9cfc7">12 %</tspan></text>
+<circle cx="213" cy="121" r="5" fill="#8aa6a1"/><text x="226" y="126" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#eef6f4">Otros <tspan fill="#a9cfc7">20 %</tspan></text>
+<text x="24" y="186" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#a9cfc7">Según el lenguaje principal de cada repo</text>
+</svg>

@@ -1,38 +1,55 @@
-# Matias Nicolas Acevedo
+<img src="assets/banner.png" alt="Matias Nicolas Acevedo, Backend Engineer. Java, Spring Boot y microservicios, con React y TypeScript. Integración de LLM y agentes de IA." width="100%">
 
 **Backend Engineer | Java, Spring Boot, Microservicios | Integración de LLM y agentes de IA**
 
-Córdoba, Argentina · [Web](https://matias-acevedo.web.app/) · [LinkedIn](https://www.linkedin.com/in/matias-nicolas-acevedo/)
+Córdoba, Argentina · [Web y portfolio](https://matias-acevedo.web.app/) · [LinkedIn](https://www.linkedin.com/in/matias-nicolas-acevedo/)
 
-Construyo backends con Java y Spring Boot, los publico e integro modelos de lenguaje cuando resuelven algo concreto. Trabajo con agentes de código a partir de specs, pruebas y revisión.
+Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend con React y TypeScript. Puedo llevar una funcionalidad completa, desde la base de datos hasta la pantalla, e integrar modelos de lenguaje cuando resuelven algo concreto.
 
-> *Backend engineer focused on Java and Spring Boot. I integrate LLMs into real products and work with coding agents through specs, tests and CI. Most docs are in Spanish.*
+> *Backend engineer with a Java and Spring Boot core, also building frontends with React and TypeScript. I integrate LLMs into products and work with coding agents through specs, tests and CI.*
 
-## Proyectos
+<p align="center">
+<img src="assets/trophies/hackathon-justina.svg" alt="Primer puesto en el Hackathon Justina Lo Cane" width="108">
+<img src="assets/trophies/pull-requests.svg" alt="Más de 800 pull requests mergeados" width="108">
+<img src="assets/trophies/commits.svg" alt="Más de 1.700 commits" width="108">
+<img src="assets/trophies/hackathon-openlab.svg" alt="Segundo puesto en el Hackathon Openlab" width="108">
+<img src="assets/trophies/mvps.svg" alt="Siete MVPs en equipo en No Country" width="108">
+<img src="assets/trophies/certificados.svg" alt="Más de 50 certificados" width="108">
+</p>
 
-### [DevNotes](https://github.com/MatiasNicolasAcevedo/devnotes)
+## Stack
 
-<a href="https://youtu.be/vudm1yDf_rY"><img src="https://raw.githubusercontent.com/MatiasNicolasAcevedo/devnotes/main/media/demo/youtube/miniatura-demo.jpg" alt="Ver la demo guiada de DevNotes" width="480"></a>
+**Backend**
 
-Editor de notas privadas para desarrolladores, con historial, transcripción de voz y extracción de texto de capturas.
+<img src="assets/stack/java.svg" alt="Java" height="30">
+<img src="assets/stack/spring-boot.svg" alt="Spring Boot" height="30">
+<img src="assets/stack/spring-security.svg" alt="Spring Security" height="30">
+<img src="assets/stack/hibernate.svg" alt="Hibernate" height="30">
+<img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="30">
+<img src="assets/stack/mysql.svg" alt="MySQL" height="30">
 
-- Integra Groq, Cloudflare Workers AI y Gemini detrás de una misma interfaz en el backend. El chat con IA está en piloto, con acceso limitado.
-- Login con Google, sesión en el servidor y datos aislados por usuario.
-- Java 21, Spring Boot 4, PostgreSQL, React y TypeScript. Publicado en Render.
+**Frontend**
 
-[Abrir la app](https://devnotes-v2dx.onrender.com/) · [Ver la demo en video](https://youtu.be/vudm1yDf_rY) · [Código](https://github.com/MatiasNicolasAcevedo/devnotes)
+<img src="assets/stack/react.svg" alt="React" height="30">
+<img src="assets/stack/typescript.svg" alt="TypeScript" height="30">
+<img src="assets/stack/javascript.svg" alt="JavaScript" height="30">
+<img src="assets/stack/tailwind.svg" alt="Tailwind CSS" height="30">
+<img src="assets/stack/vite.svg" alt="Vite" height="30">
 
-### [Starter Spring Boot + React](https://github.com/MatiasNicolasAcevedo/starter-spring-react)
+**IA**
 
-Plantilla para crear y publicar una aplicación completa en un solo contenedor, preparada para trabajar con agentes.
+<img src="assets/stack/claude-code.svg" alt="Claude Code" height="30">
+<img src="assets/stack/codex.svg" alt="Codex" height="30">
+<img src="assets/stack/gemini.svg" alt="Gemini API" height="30">
 
-- Trae `AGENTS.md` y tres skills que funcionan igual en Claude Code y Codex.
-- CI en paralelo, con pruebas contra PostgreSQL real y recorridos en navegador sobre la imagen final.
-- Seguridad resuelta: Google OIDC, CSRF y rutas denegadas por defecto.
+**Calidad y entrega**
 
-### [Justina.io](https://github.com/MatiasNicolasAcevedo/h1-04-java-react)
-
-Primer puesto en el Hackathon Justina Lo Cane. Trabajé en el backend y el frontend, en un equipo multidisciplinario. [Ver la app](https://hackathon-por-justina.web.app/).
+<img src="assets/stack/junit.svg" alt="JUnit" height="30">
+<img src="assets/stack/testcontainers.svg" alt="Testcontainers" height="30">
+<img src="assets/stack/playwright.svg" alt="Playwright" height="30">
+<img src="assets/stack/docker.svg" alt="Docker" height="30">
+<img src="assets/stack/github-actions.svg" alt="GitHub Actions" height="30">
+<img src="assets/stack/git.svg" alt="Git" height="30">
 
 ## Cómo trabajo con IA
 
@@ -41,27 +58,28 @@ Primer puesto en el Hackathon Justina Lo Cane. Trabajé en el backend y el front
 3. **Pruebas que deciden.** La CI valida cada cambio con bases de datos y navegadores reales.
 4. **Revisión aparte.** Quien implementa un cambio no lo aprueba en el mismo contexto.
 
-Se puede ver aplicado en el [AGENTS.md](https://github.com/MatiasNicolasAcevedo/starter-spring-react/blob/main/AGENTS.md) y las [skills](https://github.com/MatiasNicolasAcevedo/starter-spring-react/tree/main/.agents/skills) del starter.
+Se puede ver aplicado en el [AGENTS.md](https://github.com/MatiasNicolasAcevedo/starter-spring-react/blob/main/AGENTS.md) y las [skills](https://github.com/MatiasNicolasAcevedo/starter-spring-react/tree/main/.agents/skills) de mi plantilla.
 
-## Stack
+## Logros destacados
 
-| | |
-|---|---|
-| **Backend** | Java, Spring Boot, Spring Security, JPA/Hibernate, APIs REST, microservicios |
-| **Datos** | PostgreSQL, MySQL, Flyway |
-| **IA** | Integración de LLM por API, Claude Code, Codex, specs y skills para agentes |
-| **Calidad y entrega** | JUnit, Mockito, Testcontainers, Playwright, Docker, GitHub Actions |
-| **Frontend** | React, TypeScript |
+- **Primer puesto** en el Hackathon Justina Lo Cane, con un MVP desarrollado en un equipo multidisciplinario.
+- **Segundo puesto** en el Hackathon Openlab.
+- **Siete MVPs funcionales** con equipos de No Country, en roles de backend, frontend, team lead y project manager.
 
-## Actividad
+## Certificaciones Destacadas
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" alt="Contribuciones y pull requests de Matias en GitHub" width="840">
-</picture>
+🔸 **1er lugar - Hackathon Justina Lo Cane** - [Certificado](https://drive.google.com/file/d/1Q9sA04c0WOGyL2YTJOI-Abs2H7o7422W/view?usp=drive_link)  
+🔸 **Platzi** - **Desarrollo Backend con Java** - [Certificado](https://drive.google.com/file/d/1JmZml9-Z1girvDX0gOMtL6_qwwPF-hBH/view?usp=sharing)  
+🔸 **ATL Academy** - **Java Backend Developer Bootcamp** - [Certificado](https://drive.google.com/file/d/1gHpErL6syp5mrwA3pqTsnlu5x14PK7nC/view?usp=drive_link)  
+🔸 **Oracle Next Education F2 T5 Back-end** - [Certificado de Finalización](https://app.aluracursos.com/program/certificate/822f7ab7-f6bc-4a8d-9874-35e77bb8fc2c)  
+🔸 **Digit@lers | Telecom | EducaciónIT** - **Bootcamp Backend Java Developer** - [Certificado](https://drive.google.com/file/d/1NjM9Mj6VR6zjgYYPfb3Xn0lbZMc843eo/view?usp=drive_link)  
+🔸 **Digit@lers | Telecom | EducaciónIT** - **Bootcamp Frontend React Developer** - [Certificado](https://drive.google.com/file/d/1NzsJKrIof9RBYm7_RMvBVT5mzpD_KjRh/view?usp=drive_link)  
 
-## Reconocimientos y formación
+🔸 **Lista Completa de +50 Certificados IT** - [Certificados](https://drive.google.com/drive/folders/1SD7B7iXG0PmdEYuB5nyuoaCHL2uiuOFa?usp=sharing)
 
-- Primer puesto en el [Hackathon Justina Lo Cane](https://drive.google.com/file/d/1Q9sA04c0WOGyL2YTJOI-Abs2H7o7422W/view?usp=drive_link) y segundo en el Hackathon Openlab.
-- Siete MVPs con equipos de No Country, como desarrollador, team lead y project manager.
-- [Más de 50 certificados](https://drive.google.com/drive/folders/1SD7B7iXG0PmdEYuB5nyuoaCHL2uiuOFa?usp=sharing) en backend, frontend y desarrollo de software.
+## En números
+
+<p align="center">
+<img src="assets/stats.svg" alt="Más de 2.400 contribuciones, 1.700 commits, 800 pull requests mergeados y 40 repositorios" width="335">
+<img src="assets/languages.svg" alt="Lenguaje principal por repositorio: Java 50 %, TypeScript 18 %, JavaScript 12 %, otros 20 %" width="335">
+</p>

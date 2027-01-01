@@ -1,0 +1,8 @@
+{
+  "nota": "Mínimos comprobados el 2027-01-01 con acceso a los repos privados. Solo crecen: la tarjeta los redondea hacia abajo y muestra el signo +.",
+  "contributions": 2499,
+  "commits": 1796,
+  "mergedPrs": 867,
+  "repositories": 43,
+  "languagesByRepository": { "Java": 20, "TypeScript": 7, "JavaScript": 5, "Otros": 8 }
+}
