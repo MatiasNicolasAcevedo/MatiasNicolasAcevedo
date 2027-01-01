@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Matias Nicolas Acevedo, Backend Engineer. Java, Spring Boot y microservicios, con React y TypeScript. Integración de LLM y agentes de IA." width="100%">
+<img src="assets/banner.png" alt="Matias Nicolas Acevedo, Backend Engineer. Java, Spring Boot y microservicios, con React y TypeScript. Integración de LLM y agentes de IA. Ilustración de un equipo y un robot que construyen una aplicación." width="100%">
 
 **Backend Engineer | Java, Spring Boot, Microservicios | Integración de LLM y agentes de IA**
 
@@ -6,7 +6,7 @@ Córdoba, Argentina · [Web y portfolio](https://matias-acevedo.web.app/) · [Li
 
 Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend con React y TypeScript. Puedo llevar una funcionalidad completa, desde la base de datos hasta la pantalla, e integrar modelos de lenguaje cuando resuelven algo concreto.
 
-> *Backend engineer with a Java and Spring Boot core, also building frontends with React and TypeScript. I integrate LLMs into products and work with coding agents through specs, tests and CI.*
+> *Backend engineer with a Java and Spring Boot core, also building frontends with React and TypeScript. I integrate LLMs into products and work with coding agents through planning, specs, harness engineering and CI.*
 
 <p align="center">
 <img src="assets/trophies/hackathon-justina.svg" alt="Primer puesto en el Hackathon Justina Lo Cane" width="108">
@@ -26,8 +26,10 @@ Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend
 <img src="assets/stack/spring-boot.svg" alt="Spring Boot" height="30">
 <img src="assets/stack/spring-security.svg" alt="Spring Security" height="30">
 <img src="assets/stack/hibernate.svg" alt="Hibernate" height="30">
+<img src="assets/stack/microservicios.svg" alt="Microservicios" height="30">
 <img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="30">
 <img src="assets/stack/mysql.svg" alt="MySQL" height="30">
+<img src="assets/stack/flyway.svg" alt="Flyway" height="30">
 </p>
 
 **Frontend**
@@ -40,12 +42,24 @@ Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend
 <img src="assets/stack/vite.svg" alt="Vite" height="30">
 </p>
 
-**IA**
+**Agentes de código**
 
 <p>
 <img src="assets/stack/claude-code.svg" alt="Claude Code" height="30">
 <img src="assets/stack/codex.svg" alt="Codex" height="30">
-<img src="assets/stack/gemini.svg" alt="Gemini API" height="30">
+<img src="assets/stack/copilot.svg" alt="GitHub Copilot" height="30">
+<img src="assets/stack/junie.svg" alt="Junie (JetBrains)" height="30">
+</p>
+
+**IA aplicada**
+
+<p>
+<img src="assets/stack/llm.svg" alt="APIs de LLM" height="30">
+<img src="assets/stack/rag.svg" alt="RAG con pgvector" height="30">
+<img src="assets/stack/tools.svg" alt="Agentes con herramientas" height="30">
+<img src="assets/stack/langchain.svg" alt="LangChain" height="30">
+<img src="assets/stack/python.svg" alt="Python" height="30">
+<img src="assets/stack/fastapi.svg" alt="FastAPI" height="30">
 </p>
 
 **Calidad y entrega**
@@ -61,12 +75,16 @@ Mi fuerte es el backend con Java y Spring Boot, y también construyo el frontend
 
 ## Cómo trabajo con IA
 
-1. **Spec primero.** Alcance y criterios de aceptación escritos antes del código.
-2. **Contexto versionado.** Las reglas del repo viven en `AGENTS.md` y los procedimientos repetidos, en skills.
-3. **Pruebas que deciden.** La CI valida cada cambio con bases de datos y navegadores reales.
-4. **Revisión aparte.** Quien implementa un cambio no lo aprueba en el mismo contexto.
+Uso agentes en todo el ciclo de desarrollo, con un método que adapto a cada proyecto y a cada equipo.
 
-Se puede ver aplicado en el [AGENTS.md](https://github.com/MatiasNicolasAcevedo/starter-spring-react/blob/main/AGENTS.md) y las [skills](https://github.com/MatiasNicolasAcevedo/starter-spring-react/tree/main/.agents/skills) de mi plantilla.
+- **Planificación.** Parto de la idea, comparo alternativas y tomo las decisiones de alcance y arquitectura. El plan queda listo antes de escribir código.
+- **Specs.** Cada entrega define su alcance, sus criterios de aceptación y cómo se va a comprobar.
+- **Harness engineering.** Preparo el entorno del agente: reglas del repo, skills, hooks, permisos y verificaciones automáticas.
+- **Tablero vivo y bitácora.** El estado, las decisiones y el próximo paso quedan versionados. Otra persona u otro agente puede retomar sin perder contexto.
+- **El modelo adecuado para cada tarea.** Uso los más capaces para planificar y revisar, y otros más livianos para tareas acotadas.
+- **Pruebas y revisión.** Pruebas automáticas, CI y una revisión independiente de quien implementó.
+
+También llevo la IA al producto: búsqueda semántica con respuestas citadas, agentes que consultan datos con herramientas, voz a texto y OCR. Integro varios proveedores de modelos, con respaldo cuando uno falla, y las decisiones importantes quedan en manos de una persona.
 
 ## Logros destacados
 
